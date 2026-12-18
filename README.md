@@ -9,3 +9,21 @@ A slack bot built on slack bolt using socket mode. It greets people joining [my 
 
 - a message that contains 'clancy'
 - a message that contains any of: 'east' 'trench' 'keons'
+
+## Running it locally
+
+You will need the following env vars:
+
+```.env
+SLACK_BOT_TOKEN=xoxb-
+SLACK_APP_TOKEN=xapp-
+SLACK_SIGNING_SECRET=
+CHANNEL_ID=
+```
+
+Then build and run the docker image:
+
+```bash
+docker build -t welcomer-of-the-kyle:latest
+docker run -d welcomer-of-the-kyle:latest
+```
