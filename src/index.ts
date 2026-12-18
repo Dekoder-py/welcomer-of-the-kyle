@@ -24,7 +24,7 @@ const app = new App({
     }
   });
 
-  app.message(/^(east||keons||trench).*/i, async ({ event, say }) => {
+  app.message(/^(east|keons|trench).*/i, async ({ event, say }) => {
     if (event.channel === process.env.CHANNEL_ID) {
       await say(`You are in violation. You cannot escape the city with no walls.`);
     }
