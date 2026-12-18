@@ -32,7 +32,7 @@ const app = new App({
     }
   });
 
-  app.command("wotk-top", async ({ ack, say }) => {
+  app.command("/wotk-top", async ({ ack, say }) => {
     ack();
     say("East is up.");
   });
