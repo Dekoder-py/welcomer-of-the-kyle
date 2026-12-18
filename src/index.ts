@@ -26,8 +26,15 @@ const app = new App({
 
   app.message(/^(east|keons|trench).*/i, async ({ event, say }) => {
     if (event.channel === process.env.CHANNEL_ID) {
-      await say(`You are in violation. You cannot escape the city with no walls.`);
+      await say(
+        `You are in violation. You cannot escape the city with no walls.`,
+      );
     }
+  });
+
+  app.command("wotk-top", async ({ ack, say }) => {
+    ack();
+    say("East is up.");
   });
 
   await app.start(process.env.port || 3000);
